@@ -11,3 +11,5 @@ YouTube Series for LLM-RAG-AGENTIC SERIES
 3. LLM-RAG-AGENTIC AI - HandsOn SESSION 1 - https://youtu.be/jf6OXoLKRQQ
 
 4. LLM-RAG-AGENTIC AI - HandsOn SESSION 2 - https://youtu.be/Xi1GqUUpVbk
+
+5. LLM-RAG-AGENTIC AI - HandsOn SESSION 3 - https://youtu.be/eABfq6Njfwg
